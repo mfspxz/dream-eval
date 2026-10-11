@@ -1,0 +1,4 @@
+raw daylog-2026-10-09.md bytes=529506 fnv1a=4c7ef6aa16889
+consolidated dream-2026-10-09.md bytes=3179 fnv1a=88c197c382df416e
+consolidated MEMORY.md bytes=164693 fnv1a=1e804ec7cf9c9777
+consolidated ALIGNMENT_SYNTHESIS.md bytes=9099 fnv1a=8777cc9cc13cc36d

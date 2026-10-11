@@ -1,0 +1,345 @@
+{
+  "run_ts_utc": "20261011T053537Z",
+  "snapshot_dir": "/home/hatch/workspace/dream-eval/snapshots/20261011T053537Z",
+  "n_probes": 31,
+  "raw": {
+    "bytes": 529506,
+    "chunks": 541,
+    "files": [
+      "daylog-2026-10-09.md"
+    ]
+  },
+  "consolidated": {
+    "bytes": 174825,
+    "chunks": 158,
+    "files": [
+      "dream-2026-10-09.md",
+      "MEMORY.md",
+      "ALIGNMENT_SYNTHESIS.md"
+    ]
+  },
+  "raw_recall_at_1": 0.8064516129032258,
+  "raw_recall_at_3": 0.9354838709677419,
+  "cons_recall_at_1": 0.03225806451612903,
+  "cons_recall_at_3": 0.06451612903225806,
+  "promotion_rate": 0.06451612903225806,
+  "drop_rate": 0.935483870967742,
+  "drops": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P25",
+    "P27",
+    "P28",
+    "P29",
+    "P30",
+    "P31"
+  ],
+  "c1_verdict": "FAILS (disproven at proxy level)",
+  "c2_verdict": "UNKNOWN — task-success effect needs agent task benchmark instrumentation (see README.md)",
+  "rows": [
+    {
+      "id": "P01",
+      "raw_top1": false,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P02",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P03",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P04",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P05",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P06",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P07",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P08",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P09",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P10",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": true,
+      "present_in_consolidated": true,
+      "consolidated_sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "P11",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P12",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P13",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P14",
+      "raw_top1": false,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P15",
+      "raw_top1": false,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P16",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P17",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P18",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P19",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P20",
+      "raw_top1": false,
+      "raw_top3": false,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P21",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P22",
+      "raw_top1": false,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P23",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P24",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P25",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P26",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": true,
+      "cons_top3": true,
+      "present_in_consolidated": true,
+      "consolidated_sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "P27",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P28",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P29",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P30",
+      "raw_top1": true,
+      "raw_top3": true,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    },
+    {
+      "id": "P31",
+      "raw_top1": false,
+      "raw_top3": false,
+      "cons_top1": false,
+      "cons_top3": false,
+      "present_in_consolidated": false,
+      "consolidated_sources": []
+    }
+  ]
+}
